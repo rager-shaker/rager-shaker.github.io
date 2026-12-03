@@ -1,0 +1,18 @@
+{
+  "id": "/owner.html",
+  "name": "Rager Shaker Owner",
+  "short_name": "Rager Owner",
+  "start_url": "/owner.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#11100e",
+  "theme_color": "#11100e",
+  "icons": [
+    {
+      "src": "owner-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
